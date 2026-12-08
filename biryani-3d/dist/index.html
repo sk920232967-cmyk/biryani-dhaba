@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZAFRAN &amp; DUM — Royal Hyderabadi Biryani Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/index-DJ8B2_gV.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-PgDzft_U.css">
+  </head>
+  <body>
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+      <div class="preloader-inner">
+        <div class="preloader-crest">
+          <svg viewBox="0 0 80 80" width="64" height="64" aria-hidden="true">
+            <circle cx="40" cy="40" r="36" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" />
+            <path d="M40 12 L48 32 L68 40 L48 48 L40 68 L32 48 L12 40 L32 32 Z" fill="none" stroke="currentColor" stroke-width="1.2" />
+            <circle cx="40" cy="40" r="6" fill="currentColor" />
+          </svg>
+        </div>
+        <p class="preloader-title">ZAFRAN &amp; DUM</p>
+        <p class="preloader-sub">Awakening the Charcoal Embers…</p>
+        <div class="preloader-bar"><span id="preloader-fill"></span></div>
+      </div>
+    </div>
+
+    <!-- Fixed 3D WebGL Canvas -->
+    <canvas id="biryani-canvas" aria-label="Interactive 3D Hyderabadi Dum Biryani Handi"></canvas>
+    <div class="vignette-overlay" aria-hidden="true"></div>
+    <div class="grain-overlay" aria-hidden="true"></div>
+
+    <!-- Top Navigation -->
+    <header class="site-header">
+      <a href="#hero" class="brand">
+        <span class="brand-mark">۞</span>
+        <span class="brand-text">
+          <strong>ZAFRAN &amp; DUM</strong>
+          <small>Est. Charminar • Royal Kitchens</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#anatomy">The Layers</a>
+        <a href="#dum-fire">Dum Pukht</a>
+        <a href="#spices">Spices</a>
+        <a href="#menu">Royal Menu</a>
+        <a href="#reserve" class="nav-cta">Reserve</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="audio-toggle" class="icon-pill" type="button" title="Toggle Hearth Soundscape" aria-pressed="false">
+          <span class="pulse-dot"></span>
+          <span id="audio-label">Hearth Audio: Off</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Floating 3D Interactive HUD -->
+    <aside class="hud-controls" aria-label="3D Handi Controls">
+      <button id="btn-seal" class="hud-btn hud-btn-primary" type="button">
+        <span class="hud-icon">✦</span>
+        <span id="btn-seal-text">Break Dum Seal</span>
+      </button>
+      <button id="btn-explode" class="hud-btn" type="button">
+        <span class="hud-icon">⇕</span>
+        <span id="btn-explode-text">Explode Layers</span>
+      </button>
+      <button id="btn-inspect" class="hud-btn" type="button">
+        <span class="hud-icon">⟳</span>
+        <span id="btn-inspect-text">360° Inspect</span>
+      </button>
+    </aside>
+
+    <!-- Chapter Progress Rail -->
+    <aside class="chapter-rail" aria-label="Story Chapters">
+      <a href="#hero" class="rail-dot active" data-chapter="0" title="The Royal Seal"><span>01</span></a>
+      <a href="#anatomy" class="rail-dot" data-chapter="1" title="Sacred Anatomy"><span>02</span></a>
+      <a href="#dum-fire" class="rail-dot" data-chapter="2" title="Dum Pukht Fire"><span>03</span></a>
+      <a href="#spices" class="rail-dot" data-chapter="3" title="Spice Symphony"><span>04</span></a>
+      <a href="#menu" class="rail-dot" data-chapter="4" title="Royal Menu"><span>05</span></a>
+      <a href="#reserve" class="rail-dot" data-chapter="5" title="Reserve Table"><span>06</span></a>
+    </aside>
+
+    <!-- Main Scroll Storytelling Container -->
+    <main id="smooth-content">
+      <!-- CHAPTER 1: HERO -->
+      <section id="hero" class="story-section hero-section" data-step="0">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="line"></span>
+            <span>Nizam’s Dastarkhwan • Hyderabad</span>
+          </div>
+          <h1 class="hero-title">
+            Sealed in Gold.<br />
+            <em>Slow-Breathed</em> by Fire.
+          </h1>
+          <p class="hero-lead">
+            An interactive 3D chronicle of authentic Hyderabadi Kacche Gosht Ki Biryani—layered in hammered copper,
+            kissed by Kashmiri saffron, and sealed beneath wheat dough over glowing tamarind embers.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#anatomy" class="btn-gold">Unseal the Handi</a>
+            <button id="hero-inspect-btn" class="btn-ghost" type="button">Rotate 3D Handi</button>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <strong>48 hrs</strong>
+              <span>Aged Basmati &amp; Yakhni</span>
+            </div>
+            <div>
+              <strong>14 Spices</strong>
+              <span>Stone-Ground &amp; Whole</span>
+            </div>
+            <div>
+              <strong>90 min</strong>
+              <span>Charcoal Dum Seal</span>
+            </div>
+          </div>
+        </div>
+        <div class="scroll-hint">
+          <span>Scroll to Unseal</span>
+          <div class="scroll-line"></div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 2: ANATOMY / EXPLODED LAYERS -->
+      <section id="anatomy" class="story-section split-section" data-step="1">
+        <div class="story-card story-card-left">
+          <span class="chapter-tag">Chapter II — Sacred Anatomy</span>
+          <h2>Four Layers of <em>Alchemy</em></h2>
+          <p>
+            Unlike hurried stir-fries, true Hyderabadi Dum Biryani is built like architecture. Raw marinated meat
+            rests at the copper base while par-boiled aged basmati crowns it—each grain elongated to nearly an inch,
+            absorbing rising steam without ever touching water.
+          </p>
+          <ul class="layer-legend">
+            <li data-layer="garnish">
+              <span class="swatch swatch-saffron"></span>
+              <div>
+                <strong>Zafran &amp; Birista Crown</strong>
+                <small>Saffron milk, crisp caramelized onions, mint &amp; roasted cashews</small>
+              </div>
+            </li>
+            <li data-layer="rice">
+              <span class="swatch swatch-ivory"></span>
+              <div>
+                <strong>2-Year Aged Basmati</strong>
+                <small>70% par-cooked grains, fluffy ivory &amp; amber-marbled</small>
+              </div>
+            </li>
+            <li data-layer="spices">
+              <span class="swatch swatch-copper"></span>
+              <div>
+                <strong>Whole Potli Aromatics</strong>
+                <small>Green cardamom, star anise, cloves, cinnamon bark &amp; bay leaf</small>
+              </div>
+            </li>
+            <li data-layer="base">
+              <span class="swatch swatch-crimson"></span>
+              <div>
+                <strong>Kacchi Yakhni Base</strong>
+                <small>Yogurt, green chili, shahi jeera &amp; slow-tenderized cuts</small>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- CHAPTER 3: THE DUM FIRE -->
+      <section id="dum-fire" class="story-section split-section align-right" data-step="2">
+        <div class="story-card story-card-right">
+          <span class="chapter-tag">Chapter III — Dum Pukht</span>
+          <h2>Breathed in Its <em>Own Steam</em></h2>
+          <p>
+            “Dum” literally means to breathe in. Once the wheat dough <em>purdah</em> seals the copper rim, glowing
+            charcoal embers are placed both beneath the handi and atop its lid—creating a gentle, pressurized aromatic
+            chamber where steam circulates endlessly.
+          </p>
+          <div class="fire-stats">
+            <div class="stat-box">
+              <span class="stat-num">85°C</span>
+              <span class="stat-label">Internal Steam Equilibrium</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Sealed Essential Oils</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 4: SPICE SYMPHONY -->
+      <section id="spices" class="story-section spices-section" data-step="3">
+        <div class="section-header-center">
+          <span class="chapter-tag">Chapter IV — The Spice Symphony</span>
+          <h2>Botanicals of the <em>Deccan</em></h2>
+          <p>Select any spice below to inspect its role and illuminate the 3D handi’s aromatic profile.</p>
+        </div>
+
+        <div class="spice-grid" id="spice-grid">
+          <button class="spice-card active" data-spice="saffron" type="button">
+            <span class="spice-origin">Pampore, Kashmir</span>
+            <h3>Mogra Saffron</h3>
+            <p>Hand-harvested crimson stigmas steeped in warm buffalo milk for liquid gold color &amp; honeyed aroma.</p>
+          </button>
+          <button class="spice-card" data-spice="cardamom" type="button">
+            <span class="spice-origin">Idukki, Kerala</span>
+            <h3>Green Cardamom</h3>
+            <p>Crushed emerald pods releasing bright eucalyptus-floral oils that cut through rich ghee.</p>
+          </button>
+          <button class="spice-card" data-spice="staranise" type="button">
+            <span class="spice-origin">Arunachal Highlands</span>
+            <h3>Chakri Phool</h3>
+            <p>Eight-pointed star anise lending deep licorice warmth to the caramelized yakhni marrow.</p>
+          </button>
+          <button class="spice-card" data-spice="clove" type="button">
+            <span class="spice-origin">Malabar Coast</span>
+            <h3>Laung &amp; Dalchini</h3>
+            <p>Sun-dried cloves and Ceylon cinnamon quills toasted gently in clarified butter before layering.</p>
+          </button>
+        </div>
+      </section>
+
+      <!-- CHAPTER 5: ROYAL MENU -->
+      <section id="menu" class="story-section menu-section" data-step="4">
+        <div class="section-header-center">
+          <span class="chapter-tag">Chapter V — The Dastarkhwan</span>
+          <h2>Signature <em>Handis</em></h2>
+          <p>Click a signature dish to preview its saffron-spice palette live on the 3D Biryani model.</p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card active" data-preset="royal">
+            <div class="menu-card-top">
+              <span class="menu-badge">Nizam’s Classic</span>
+              <span class="menu-price">₹1,250</span>
+            </div>
+            <h3>Kacche Gosht Ki Dum Biryani</h3>
+            <p>
+              24-hour raw-marinated Deccan lamb layered with aged Basmati, Mogra saffron, mint, and crisp birista
+              under a hand-rolled wheat seal.
+            </p>
+            <div class="menu-card-actions">
+              <button class="btn-outline preview-preset" data-preset="royal" type="button">Preview in 3D</button>
+              <button class="btn-gold-sm add-order" data-dish="Kacche Gosht Ki Dum Biryani" type="button">Select Handi</button>
+            </div>
+          </article>
+
+          <article class="menu-card" data-preset="emerald">
+            <div class="menu-card-top">
+              <span class="menu-badge">Garden Heritage</span>
+              <span class="menu-price">₹920</span>
+            </div>
+            <h3>Zafrani Subz &amp; Paneer Handi</h3>
+            <p>
+              Char-grilled malai paneer, baby jackfruit, and heirloom roots infused with fresh pudina, rosewater, and
+              cashew-kewra steam.
+            </p>
+            <div class="menu-card-actions">
+              <button class="btn-outline preview-preset" data-preset="emerald" type="button">Preview in 3D</button>
+              <button class="btn-gold-sm add-order" data-dish="Zafrani Subz & Paneer Handi" type="button">Select Handi</button>
+            </div>
+          </article>
+
+          <article class="menu-card" data-preset="smoked">
+            <div class="menu-card-top">
+              <span class="menu-badge">Dhungar Edition</span>
+              <span class="menu-price">₹1,150</span>
+            </div>
+            <h3>Murgh Dhungar Charcoal Biryani</h3>
+            <p>
+              Free-range chicken smoked over live clove-infused tamarind charcoal prior to slow dum cooking, rich with
+              amber ghee and black cardamom.
+            </p>
+            <div class="menu-card-actions">
+              <button class="btn-outline preview-preset" data-preset="smoked" type="button">Preview in 3D</button>
+              <button class="btn-gold-sm add-order" data-dish="Murgh Dhungar Charcoal Biryani" type="button">Select Handi</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- CHAPTER 6: RESERVE -->
+      <section id="reserve" class="story-section reserve-section" data-step="5">
+        <div class="reserve-panel">
+          <div class="reserve-info">
+            <span class="chapter-tag">Chapter VI — Private Dining</span>
+            <h2>Break the Seal at <em>Your Table</em></h2>
+            <p>
+              Every handi is sealed to order and unsealed tableside with a burst of saffron steam. Reserve your
+              evening seating or pre-order a copper handi for your gathering.
+            </p>
+            <div class="selected-handi-pill" id="selected-handi-pill">
+              Selected Handi: <strong id="selected-handi-name">Kacche Gosht Ki Dum Biryani</strong>
+            </div>
+            <div class="venue-details">
+              <div>
+                <strong>Location</strong>
+                <span>Laad Bazaar Heritage Courtyard, Hyderabad</span>
+              </div>
+              <div>
+                <strong>Dum Seatings</strong>
+                <span>6:30 PM • 8:15 PM • 10:00 PM</span>
+              </div>
+            </div>
+          </div>
+
+          <form id="reserve-form" class="reserve-form">
+            <label>
+              <span>Guest Name</span>
+              <input type="text" name="name" placeholder="Aarav Nizamuddin" required />
+            </label>
+            <div class="form-row">
+              <label>
+                <span>Guests</span>
+                <select name="guests">
+                  <option value="2">2 Guests</option>
+                  <option value="4" selected>4 Guests (Family Handi)</option>
+                  <option value="6">6 Guests (Royal Degchi)</option>
+                  <option value="8">8+ Private Dastarkhwan</option>
+                </select>
+              </label>
+              <label>
+                <span>Seating</span>
+                <select name="time">
+                  <option>6:30 PM — First Dum</option>
+                  <option selected>8:15 PM — Royal Evening</option>
+                  <option>10:00 PM — Midnight Coal</option>
+                </select>
+              </label>
+            </div>
+            <label>
+              <span>Spice &amp; Mirchi-Ka-Salan Preference</span>
+              <select name="spiceLevel">
+                <option>Nizami Mild (Aromatic Saffron Forward)</option>
+                <option selected>Authentic Hyderabadi (Balanced Heat)</option>
+                <option>Deccan Fire (Guntur Chili &amp; Black Pepper)</option>
+              </select>
+            </label>
+            <button type="submit" class="btn-gold full-width">Confirm Royal Handi</button>
+          </form>
+        </div>
+
+        <footer class="site-footer">
+          <div class="footer-ornament" aria-hidden="true">─── ✦ ۞ ✦ ───</div>
+          <p>ZAFRAN &amp; DUM • Crafted in Interactive 3D with Three.js &amp; Custom Shaders</p>
+        </footer>
+      </section>
+    </main>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  </body>
+</html>
